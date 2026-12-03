@@ -1,0 +1,16 @@
+{
+  "name": "KrishiMitra — Smart Agriculture Platform",
+  "short_name": "KrishiMitra",
+  "description": "Smart Farming. Better Decisions. Higher Profits.",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#FAF8F2",
+  "theme_color": "#1B5E20",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

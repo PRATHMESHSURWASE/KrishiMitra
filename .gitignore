@@ -1,0 +1,87 @@
+
+# ==========================================
+# KRISHIMITRA - GITIGNORE
+# ==========================================
+
+# Node.js dependencies
+node_modules/
+**/node_modules/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+**/.venv/
+**/venv/
+**/env/
+
+# Python cache and compiled files
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Python testing and tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment variables and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Frontend build outputs
+dist/
+**/dist/
+build/
+**/build/
+coverage/
+
+# TypeScript generated files
+*.tsbuildinfo
+
+# Runtime uploads
+backend/uploads/
+ai-service/uploads/
+uploads/
+**/uploads/
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
+
+# MongoDB local binaries and data
+.mongodb/
+.mongodb-binaries/
+backend/.mongodb-binaries/
+data/db/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
+*.bak

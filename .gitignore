@@ -1,87 +1,101 @@
 
-# ==========================================
-# KRISHIMITRA - GITIGNORE
-# ==========================================
+# ============================================================
+# KrishiMitra - Git Ignore
+# ============================================================
 
-# Node.js dependencies
-node_modules/
-**/node_modules/
-
-# Python virtual environments
-.venv/
-venv/
-env/
-ENV/
-**/.venv/
-**/venv/
-**/env/
-
-# Python cache and compiled files
-__pycache__/
-**/__pycache__/
-*.py[cod]
-*$py.class
-
-# Python testing and tooling
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.coverage
-htmlcov/
-
-# Environment variables and secrets
+# ----------------------------
+# Environment variables & secrets
+# ----------------------------
 .env
 .env.*
 **/.env
 **/.env.*
-!.env.example
-!**/.env.example
 
-# Frontend build outputs
+# ----------------------------
+# Node.js dependencies
+# ----------------------------
+node_modules/
+**/node_modules/
+
+# ----------------------------
+# Python virtual environments
+# ----------------------------
+.venv/
+**/.venv/
+venv/
+**/venv/
+env/
+**/env/
+
+# ----------------------------
+# Python cache & test artifacts
+# ----------------------------
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ----------------------------
+# Frontend build output
+# ----------------------------
 dist/
 **/dist/
 build/
 **/build/
 coverage/
+**/coverage/
 
-# TypeScript generated files
+# ----------------------------
+# TypeScript cache
+# ----------------------------
 *.tsbuildinfo
 
-# Runtime uploads
-backend/uploads/
-ai-service/uploads/
+# ----------------------------
+# Runtime uploads & user data
+# ----------------------------
 uploads/
 **/uploads/
+backend/uploads/
+ai-service/uploads/
 
-# Local database files
+# ----------------------------
+# Local databases & binaries
+# ----------------------------
 *.db
 *.sqlite
 *.sqlite3
-
-# MongoDB local binaries and data
 .mongodb/
 .mongodb-binaries/
-backend/.mongodb-binaries/
-data/db/
+**/.mongodb-binaries/
 
+# ----------------------------
 # Logs
+# ----------------------------
 *.log
 npm-debug.log*
 yarn-debug.log*
 pnpm-debug.log*
 
-# OS generated files
+# ----------------------------
+# OS-generated files
+# ----------------------------
 .DS_Store
 Thumbs.db
 Desktop.ini
 
-# IDE and editor settings
-.vscode/
+# ----------------------------
+# IDE & editor files
+# ----------------------------
 .idea/
+.vscode/
 *.swp
 *.swo
 
+# ----------------------------
 # Temporary files
+# ----------------------------
 *.tmp
 *.temp
 *.bak

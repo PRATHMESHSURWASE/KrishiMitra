@@ -23,6 +23,8 @@ Powered by Google's Gemini AI, KrishiMitra helps farmers identify potential crop
 
 Our vision is to make AI-powered agricultural knowledge accessible to every farmer, regardless of language or technical experience.
 
+live link: https://krishimitra-nu-one.vercel.app/
+
 ## 🎥 Application Screenshots
 
 The screenshots below show the current KrishiMitra interface. Images are stored in `docs/screenshots/` and displayed at a consistent width for easier viewing.
@@ -303,3 +305,4 @@ KrishiMitra provides AI-generated agricultural information for assistance and ed
   <strong>🌱 KrishiMitra</strong><br>
   Empowering Farmers Through Artificial Intelligence.
 </p>
+

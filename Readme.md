@@ -1,11 +1,14 @@
-# 🌱 KrishiMitra – AI-Powered Farming Companion
-
 <p align="center">
-  <strong>Smarter Farming. Stronger Communities. Better Futures.</strong>
+  <strong>🌱 KrishiMitra</strong><br>
+  <em>Smarter Farming. Stronger Communities. Better Futures.</em>
 </p>
 
 <p align="center">
   A Gemini-powered multilingual agricultural platform built to empower Indian farmers through AI-driven insights, accessible farming guidance, and community collaboration.
+</p>
+
+<p align="center">
+  <a href="https://krishimitra-nu-one.vercel.app/">Live Demo</a>
 </p>
 
 ---
@@ -19,6 +22,45 @@ Agriculture is the backbone of India, yet millions of farmers face challenges su
 Powered by Google's Gemini AI, KrishiMitra helps farmers identify potential crop diseases, receive farming guidance in regional languages, compare agricultural market prices, estimate profits, and connect with other farmers.
 
 Our vision is to make AI-powered agricultural knowledge accessible to every farmer, regardless of language or technical experience.
+
+## 🎥 Application Screenshots
+
+The screenshots below show the current KrishiMitra interface. Images are stored in `docs/screenshots/` and displayed at a consistent width for easier viewing.
+
+### 1. Farmer Dashboard
+<p align="center">
+  <img src="docs/screenshots/01-dashboard.webp" width="100%" alt="KrishiMitra farmer dashboard">
+</p>
+
+### 2. AI Mandi & Profit Optimizer
+<p align="center">
+  <img src="docs/screenshots/02-profit-optimizer.webp" width="100%" alt="AI mandi and profit optimizer form">
+</p>
+
+### 3. AI Crop Recommendation
+<p align="center">
+  <img src="docs/screenshots/03-crop-advisor.webp" width="100%" alt="AI crop recommendation engine">
+</p>
+
+### 4. Weather & Agromet Intelligence
+<p align="center">
+  <img src="docs/screenshots/04-weather-intelligence.webp" width="100%" alt="Weather forecast and agromet intelligence">
+</p>
+
+### 5. AI Crop Disease Detection
+<p align="center">
+  <img src="docs/screenshots/05-crop-doctor.webp" width="100%" alt="AI crop disease detection interface">
+</p>
+
+### 6. Agricultural Expense & Profit Tracker
+<p align="center">
+  <img src="docs/screenshots/06-expense-tracker.webp" width="100%" alt="Agricultural expense and profit tracker">
+</p>
+
+### 7. Government Schemes & Verified News
+<p align="center">
+  <img src="docs/screenshots/07-government-schemes.webp" width="100%" alt="Government agricultural schemes and verified news">
+</p>
 
 ## 🎯 Problem Statement
 
@@ -67,7 +109,28 @@ Instead of relying on multiple disconnected sources, farmers can access essentia
 - Calculate estimated gross revenue and net profit.
 - Identify potentially more profitable markets.
 
-### 5. 👨‍🌾 Farmer Community
+### 5. 🌱 AI Crop Recommendation
+- Provide location, season, soil, water availability, and weather-related inputs.
+- Generate crop recommendations ranked by agronomic suitability and expected profitability.
+- Use the recommendations as decision support, alongside local agricultural expertise.
+
+### 6. 🌦️ Weather & Agromet Intelligence
+- View location-specific weather information and forecasts.
+- Access available severe-weather warnings.
+- Receive spraying and irrigation advisories.
+
+### 7. 🧾 Agricultural Expense & Profit Tracker
+- Record cultivation expenses and crop-sale revenue.
+- Track categories such as seeds, fertilizers, labour, irrigation, equipment, and transport.
+- View estimated cultivation costs, revenue, and net farm profit.
+
+### 8. 🏛️ Government Schemes & Verified News
+- Explore central and state agricultural support schemes.
+- Review scheme benefits and eligibility criteria.
+- Access official application portal links where available.
+- Verify eligibility and application requirements on the official portal.
+
+### 9. 👨‍🌾 Farmer Community
 - Create and share farming-related posts.
 - Discuss crop diseases and agricultural challenges.
 - Share experiences and practical knowledge.
@@ -106,18 +169,18 @@ Financial calculations are handled through application logic to ensure consisten
 
 ```text
                  ┌──────────────────────┐
-                 │       Farmer         │
+                 │        Farmer        │
                  └──────────┬───────────┘
                             │
                             ▼
                  ┌──────────────────────┐
-                 │   React Frontend     │
-                 │   User Interface     │
+                 │    React Frontend    │
+                 │    User Interface   │
                  └──────────┬───────────┘
                             │
                             ▼
                  ┌──────────────────────┐
-                 │   Node.js + Express  │
+                 │  Node.js + Express   │
                  │     Backend APIs     │
                  └──────┬───────────────┘
                         │
@@ -175,7 +238,7 @@ Make sure you have installed:
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/PRATHMESHSURWASE/KrishiMitra
+git clone https://github.com/PRATHMESHSURWASE/KrishiMitra.git
 ```
 
 **2. Navigate to the project directory**
@@ -194,7 +257,7 @@ If the frontend and backend have separate directories, install their dependencie
 
 **4. Configure environment variables**
 
-Create a `.env` file and configure the required credentials.
+Create the required `.env` file(s) and configure the credentials used by your application. For example:
 
 ```env
 PORT=5000
@@ -202,13 +265,11 @@ MONGODB_URI=your_mongodb_connection_string
 GEMINI_API_KEY=your_gemini_api_key
 ```
 
-Never commit your `.env` file or expose API keys publicly.
+Use the variable names expected by your backend and AI service configuration. Never commit `.env` files or expose API keys publicly.
 
 **5. Start the application**
 
-Use the appropriate development command defined in your project's `package.json`.
-
-For example:
+Use the appropriate development command defined in your project's `package.json`. For example:
 
 ```bash
 npm run dev
@@ -216,11 +277,9 @@ npm run dev
 
 ## 🏆 Hackathon
 
-**Event:** GDG Pune – Build with Gemini: Pune Metro Edition 2026
-
-**Category:** Civic and Community Tools
-
-**Project:** KrishiMitra – AI-Powered Farming Companion
+- **Event:** GDG Pune – Build with Gemini: Pune Metro Edition 2026
+- **Category:** Civic and Community Tools
+- **Project:** KrishiMitra – AI-Powered Farming Companion
 
 Our goal is to demonstrate how generative AI can address real-world agricultural challenges, improve digital accessibility, and empower India's farming communities.
 
@@ -236,11 +295,11 @@ Our goal is to demonstrate how generative AI can address real-world agricultural
 
 ## 📜 Disclaimer
 
-KrishiMitra provides AI-generated agricultural information for assistance and educational purposes. Crop disease predictions and treatment suggestions should be verified with qualified agricultural experts before taking action. Market prices and profit estimates depend on the availability, accuracy, and freshness of source data. Actual results may vary.
+KrishiMitra provides AI-generated agricultural information for assistance and educational purposes. Crop disease predictions and treatment suggestions should be verified with qualified agricultural experts before taking action. Market prices and profit estimates depend on the availability, accuracy, and freshness of source data. Actual results may vary. Government scheme information should always be checked on the relevant official portal.
 
 ---
 
 <p align="center">
-  <strong>🌱 KrishiMitra</strong><br/>
+  <strong>🌱 KrishiMitra</strong><br>
   Empowering Farmers Through Artificial Intelligence.
 </p>
